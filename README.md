@@ -13,7 +13,7 @@ I'm building **LTM – Local Territory Manager** with help from OpenAI Codex: a 
 
 Run LTM on your own **Mac, Windows computer or Home Assistant**. Start with paper cards and assignment records, then add addresses and map drawing at your own pace.
 
-**[Website](https://localterritorymanager.netlify.app/) · [Try the demo](https://bib007.github.io/LTM-Local-Territory-Manager/) · [Installation guide](https://github.com/Bib007/LTM-Local-Territory-Manager/blob/main/docs/INSTALL.en.md)**
+**[Website](https://localterritorymanager.com/) · [Try the demo](https://bib007.github.io/LTM-Local-Territory-Manager/) · [Installation guide](https://github.com/Bib007/LTM-Local-Territory-Manager/blob/main/docs/INSTALL.en.md)**
 
 *The demo needs no account or installation and uses fictional examples. Explore administrator and territory-desk assistant views.*
 
