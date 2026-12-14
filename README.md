@@ -83,17 +83,18 @@ If you find my projects useful, a voluntary one-time contribution can help cover
 | ChatGPT for development · 24 August 2026 | 179.00 |
 | ChatGPT for development · 5 October 2026 | 179.00 |
 | ChatGPT for development · 3 November 2026 | 179.00 |
+| ChatGPT for development · 3 December 2026 | 179.00 |
 | Cloudflare domain · 30 November 2026 | 77.51 |
-| **Total goal** | **614.51** |
+| **Total goal** | **793.51** |
 
 **Funding progress — 0.0%**
 
-`░░░░░░░░░░░░░░░░░░░░` **DKK 0.00 / 614.51**
+`░░░░░░░░░░░░░░░░░░░░` **DKK 0.00 / 793.51**
 
 | Contributions | Amount (DKK) |
 | :--- | ---: |
 | Received after fees and refunds | 0.00 |
-| **Remaining to reach the goal** | **614.51** |
+| **Remaining to reach the goal** | **793.51** |
 
 [![Buy me a coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000)](https://buymeacoffee.com/bib_007)
 <!-- SUPPORT_ACCOUNTING_END -->
