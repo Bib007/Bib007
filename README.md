@@ -51,11 +51,11 @@ A compact sound-level indicator for meeting halls and AV teams. Monitor micropho
 [![Stars](https://img.shields.io/github/stars/Bib007/JWPUB_Studio?style=flat-square&logo=github)](https://github.com/Bib007/JWPUB_Studio/stargazers)
 [![Asset downloads](https://img.shields.io/github/downloads/Bib007/JWPUB_Studio/total?style=flat-square&label=Asset%20downloads)](https://github.com/Bib007/JWPUB_Studio/releases)
 
-A bilingual visual writing tool for personal Bible study notes, talk outlines and manuscripts. Format your text, insert scripture references, save editable projects and experiment with JWPUB export for JW Library.
+A multilingual visual writing tool for personal Bible study notes, talk outlines and manuscripts. Format your text, insert scripture references, save editable projects and experiment with JWPUB export for JW Library.
 
 **Platforms:** Windows · macOS (Apple Silicon)
 
-[Download](https://github.com/Bib007/JWPUB_Studio/releases/latest) · [Source code & guide](https://github.com/Bib007/JWPUB_Studio)
+[Website](https://bib007.github.io/JWPUB_Studio/) · [Download](https://github.com/Bib007/JWPUB_Studio/releases/latest) · [Source code & guide](https://github.com/Bib007/JWPUB_Studio)
 
 ---
 
@@ -116,7 +116,7 @@ Jeg hedder Bib og interesserer mig for automation, IT og softwareudvikling. Med 
 
 - **[LTM](https://localterritorymanager.com/da/)** — Lokal administration af distriktskort, udleveringer, historik og rapporter.
 - **[HallMeter](https://github.com/Bib007/HallMeter)** — Overvågning og kalibrering af lydniveauer til AV-teams.
-- **[JWPUB Studio](https://github.com/Bib007/JWPUB_Studio)** — Tekstredigering, bibelhenvisninger og eksperimentel JWPUB-eksport.
+- **[JWPUB Studio](https://bib007.github.io/JWPUB_Studio/da/)** — Tekstredigering, bibelhenvisninger og eksperimentel JWPUB-eksport.
 
 Idéer og fejlmeldinger er velkomne. Hvis du har lyst, kan du også [se udgifterne og støtte mine projekter med et frivilligt engangsbidrag](#support-my-projects) til domæne, hosting og udviklingsværktøjer. Det er ikke et krav for at bruge programmerne.
 
