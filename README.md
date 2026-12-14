@@ -73,11 +73,34 @@ I combine interests in automation and technology with AI-assisted software devel
 
 ## Support my projects
 
-If you find my projects useful and would like to help cover costs such as domain registration, hosting and development tools, you can make a voluntary one-time contribution.
+If you find my projects useful, a voluntary one-time contribution can help cover development and running costs. The software remains free to use.
+
+<!-- SUPPORT_ACCOUNTING_START -->
+### Development & running costs
+
+| Confirmed expense | Amount (DKK) |
+| :--- | ---: |
+| ChatGPT for development · 24 August 2026 | 179.00 |
+| ChatGPT for development · 5 October 2026 | 179.00 |
+| ChatGPT for development · 3 November 2026 | 179.00 |
+| Cloudflare domain · 30 November 2026 | 77.51 |
+| **Total goal** | **614.51** |
+
+**Funding progress — 0.0%**
+
+`░░░░░░░░░░░░░░░░░░░░` **DKK 0.00 / 614.51**
+
+| Contributions | Amount (DKK) |
+| :--- | ---: |
+| Received after fees and refunds | 0.00 |
+| **Remaining to reach the goal** | **614.51** |
 
 [![Buy me a coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000)](https://buymeacoffee.com/bib_007)
+<!-- SUPPORT_ACCOUNTING_END -->
 
-There is absolutely no obligation to contribute. Donations are not required to use the software. Feedback, bug reports and GitHub stars are also greatly appreciated!
+*This is the same collection shown on the [LTM support page](https://localterritorymanager.com/en/support/). Figures are updated manually using confirmed costs and net contributions; they are not a live payment balance.*
+
+There is absolutely no obligation to contribute. Feedback, bug reports and GitHub stars are also greatly appreciated!
 
 ## Feedback & collaboration
 
@@ -94,7 +117,7 @@ Jeg hedder Bib og interesserer mig for automation, IT og softwareudvikling. Med 
 - **[HallMeter](https://github.com/Bib007/HallMeter)** — Overvågning og kalibrering af lydniveauer til AV-teams.
 - **[JWPUB Studio](https://github.com/Bib007/JWPUB_Studio)** — Tekstredigering, bibelhenvisninger og eksperimentel JWPUB-eksport.
 
-Idéer og fejlmeldinger er velkomne. Hvis du har lyst, kan du også [støtte mine projekter med et frivilligt engangsbidrag](https://buymeacoffee.com/bib_007) til domæne, hosting og udviklingsværktøjer. Det er ikke et krav for at bruge programmerne.
+Idéer og fejlmeldinger er velkomne. Hvis du har lyst, kan du også [se udgifterne og støtte mine projekter med et frivilligt engangsbidrag](#support-my-projects) til domæne, hosting og udviklingsværktøjer. Det er ikke et krav for at bruge programmerne.
 
 </details>
 
