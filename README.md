@@ -71,6 +71,14 @@ A bilingual visual writing tool for personal Bible study notes, talk outlines an
 
 I combine interests in automation and technology with AI-assisted software development. I aim to make the tools easy to install, document and maintain, with separate stable and experimental releases where appropriate.
 
+## Support my projects
+
+If you find my projects useful and would like to help cover costs such as domain registration, hosting and development tools, you can make a voluntary one-time contribution.
+
+[![Buy me a coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000)](https://buymeacoffee.com/bib_007)
+
+There is absolutely no obligation to contribute. Donations are not required to use the software. Feedback, bug reports and GitHub stars are also greatly appreciated!
+
 ## Feedback & collaboration
 
 Found a bug, have an idea or want to try a project? Open an issue in the relevant repository. For LTM, you can also use the [website feedback form](https://localterritorymanager.com/en/feedback/) without a GitHub account.
@@ -86,7 +94,7 @@ Jeg hedder Bib og interesserer mig for automation, IT og softwareudvikling. Med 
 - **[HallMeter](https://github.com/Bib007/HallMeter)** — Overvågning og kalibrering af lydniveauer til AV-teams.
 - **[JWPUB Studio](https://github.com/Bib007/JWPUB_Studio)** — Tekstredigering, bibelhenvisninger og eksperimentel JWPUB-eksport.
 
-Idéer og fejlmeldinger er velkomne.
+Idéer og fejlmeldinger er velkomne. Hvis du har lyst, kan du også [støtte mine projekter med et frivilligt engangsbidrag](https://buymeacoffee.com/bib_007) til domæne, hosting og udviklingsværktøjer. Det er ikke et krav for at bruge programmerne.
 
 </details>
 
