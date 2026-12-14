@@ -31,6 +31,20 @@ A free, self-hosted tool for territory administration in congregations of Jehova
 
 **In development:** LTM 2.0.0 Portal — a new experience for securely accessing and managing assigned territories. Not yet a stable release.
 
+### JWPUB Studio
+
+<img src="https://raw.githubusercontent.com/Bib007/JWPUB_Studio/main/docs/images/logo.svg" alt="JWPUB Studio" width="64">
+
+[![Latest release](https://img.shields.io/github/v/release/Bib007/JWPUB_Studio?style=flat-square&label=Release&color=2563eb)](https://github.com/Bib007/JWPUB_Studio/releases/latest)
+[![Stars](https://img.shields.io/github/stars/Bib007/JWPUB_Studio?style=flat-square&logo=github)](https://github.com/Bib007/JWPUB_Studio/stargazers)
+[![Asset downloads](https://img.shields.io/github/downloads/Bib007/JWPUB_Studio/total?style=flat-square&label=Asset%20downloads)](https://github.com/Bib007/JWPUB_Studio/releases)
+
+A visual editor with 14 interface languages for personal Bible study notes, talk outlines and manuscripts. Format your text, insert scripture references, save editable projects and experiment with JWPUB export for JW Library.
+
+**Platforms:** Windows (x64 and ARM64) · macOS (Apple Silicon and Intel)
+
+[Website](https://bib007.github.io/JWPUB_Studio/) · [Download](https://github.com/Bib007/JWPUB_Studio/releases/latest) · [Source code & guide](https://github.com/Bib007/JWPUB_Studio)
+
 ### HallMeter
 
 <img src="https://raw.githubusercontent.com/Bib007/HallMeter/main/assets/logo.svg" alt="HallMeter logo" width="64">
@@ -44,18 +58,6 @@ A compact sound-level indicator for meeting halls and AV teams. Monitor micropho
 **Platform:** Windows · Mobile browser companion
 
 [Download](https://github.com/Bib007/HallMeter/releases/latest) · [Calibration guide](https://github.com/Bib007/HallMeter/blob/main/docs/calibration.en.md) · [Source code](https://github.com/Bib007/HallMeter)
-
-### JWPUB Studio
-
-[![Latest release](https://img.shields.io/github/v/release/Bib007/JWPUB_Studio?style=flat-square&label=Release&color=2563eb)](https://github.com/Bib007/JWPUB_Studio/releases/latest)
-[![Stars](https://img.shields.io/github/stars/Bib007/JWPUB_Studio?style=flat-square&logo=github)](https://github.com/Bib007/JWPUB_Studio/stargazers)
-[![Asset downloads](https://img.shields.io/github/downloads/Bib007/JWPUB_Studio/total?style=flat-square&label=Asset%20downloads)](https://github.com/Bib007/JWPUB_Studio/releases)
-
-A multilingual visual writing tool for personal Bible study notes, talk outlines and manuscripts. Format your text, insert scripture references, save editable projects and experiment with JWPUB export for JW Library.
-
-**Platforms:** Windows · macOS (Apple Silicon)
-
-[Website](https://bib007.github.io/JWPUB_Studio/) · [Download](https://github.com/Bib007/JWPUB_Studio/releases/latest) · [Source code & guide](https://github.com/Bib007/JWPUB_Studio)
 
 ---
 
