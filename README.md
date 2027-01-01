@@ -31,6 +31,18 @@ A free, self-hosted tool for territory administration in congregations of Jehova
 
 **In development:** LTM 2.0.0 Portal — a new experience for securely accessing and managing assigned territories. Not yet a stable release.
 
+### Nest Panel for Home Assistant
+
+<img src="https://raw.githubusercontent.com/Bib007/HA-Nest-Panel/main/nest_panel/logo.png" alt="Nest Panel" width="180">
+
+Build touch-friendly Home Assistant panels for Google Nest Hub or a local browser. Arrange cards in a visual builder, control lights, see sensor charts, and choose a separate night clock without changing your existing dashboards.
+
+**Platform:** Home Assistant OS · Nest Hub via DashCast · Local browser
+
+[Project and demo](https://github.com/Bib007/HA-Nest-Panel#demo) · [Install via Home Assistant](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FBib007%2FHA-Nest-Panel)
+
+
+
 ### JWPUB Studio
 
 <img src="https://raw.githubusercontent.com/Bib007/JWPUB_Studio/main/docs/images/logo.svg" alt="JWPUB Studio" width="64">
