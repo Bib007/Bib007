@@ -35,6 +35,12 @@ A free, self-hosted tool for territory administration in congregations of Jehova
 
 <img src="https://raw.githubusercontent.com/Bib007/HA-Nest-Panel/main/nest_panel/logo.png" alt="Nest Panel" width="180">
 
+[![Stable version: 0.11.0](https://img.shields.io/badge/Stable-0.11.0-2563eb?style=flat-square)](https://github.com/Bib007/HA-Nest-Panel/blob/main/nest_panel/CHANGELOG.md)
+[![Stars](https://img.shields.io/github/stars/Bib007/HA-Nest-Panel?style=flat-square&logo=github)](https://github.com/Bib007/HA-Nest-Panel/stargazers)
+[![Build checks](https://img.shields.io/github/actions/workflow/status/Bib007/HA-Nest-Panel/checks.yml?branch=main&style=flat-square&label=Checks)](https://github.com/Bib007/HA-Nest-Panel/actions/workflows/checks.yml)
+
+
+
 Build touch-friendly Home Assistant panels for Google Nest Hub or a local browser. Arrange cards in a visual builder, control lights, see sensor charts, and choose a separate night clock without changing your existing dashboards.
 
 **Platform:** Home Assistant OS · Nest Hub via DashCast · Local browser
